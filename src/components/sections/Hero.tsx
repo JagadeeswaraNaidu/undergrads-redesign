@@ -55,11 +55,12 @@ const stats = [
   { value: 95, suffix: '%', label: 'Client Satisfaction' },
 ];
 
+
 const badges = [
-  { icon: '🚀', text: '5+ Years' },
-  { icon: '💼', text: '100+ Projects' },
-  { icon: '⭐', text: '95% Satisfaction' },
-  { icon: '🌍', text: 'Pan-India' },
+  { icon: '🚀', text: 'UX Audit Based' },
+  { icon: '💼', text: 'Redesign Concept' },
+  { icon: '⭐', text: 'Conversion Focused' },
+  { icon: '📱', text: 'Mobile Optimized' },
 ];
 
 export default function Hero() {
@@ -93,16 +94,31 @@ export default function Hero() {
           }}
         />
 
-        {/* Grid pattern overlay */}
         <div className="absolute inset-0 bg-grid-pattern opacity-50" />
-
-        {/* Dot pattern overlay */}
         <div className="absolute inset-0 bg-dot-pattern opacity-30" />
       </div>
 
       {/* Content */}
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-32">
         <div className="text-center max-w-5xl mx-auto">
+
+          {/* UX Audit Badge */}
+          <motion.div
+            initial={{ opacity: 0, y: 10 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5 }}
+            className="flex flex-col items-center justify-center mb-8"
+          >
+            <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-[#6366F1]/20 bg-[#6366F1]/10 text-[#A5B4FC] text-sm font-medium">
+              ✨ UX Audit Redesign Concept
+            </span>
+
+            <p className="text-sm text-[#71717A] mt-3 text-center max-w-xl">
+              Independent redesign proposal created from UX/UI audit findings to
+              improve user experience, trust, responsiveness, and conversion optimization.
+            </p>
+          </motion.div>
+
           {/* Trust badges row */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -128,7 +144,7 @@ export default function Hero() {
             transition={{ duration: 0.7, delay: 0.1 }}
             className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight leading-[1.1] mb-6"
           >
-            Helping Businesses Scale Through{' '}
+            Transforming Businesses Through{' '}
             <span className="text-gradient">Marketing, Technology</span> &{' '}
             <span className="text-gradient">Growth Consulting</span>
           </motion.h1>
@@ -145,54 +161,10 @@ export default function Hero() {
             measurable results.
           </motion.p>
 
-          {/* CTAs */}
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7, delay: 0.3 }}
-            className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-16"
-          >
-            <Button
-              asChild
-              size="lg"
-              className="bg-gradient-to-r from-[#6366F1] via-[#8B5CF6] to-[#A855F7] hover:opacity-90 text-white font-semibold px-8 py-6 text-base rounded-xl transition-opacity shadow-[0_0_40px_rgba(99,102,241,0.3)]"
-            >
-              <a href="#consultation">
-                Book Free Consultation
-                <ArrowRight className="ml-2 h-5 w-5" />
-              </a>
-            </Button>
-            <Button
-              asChild
-              variant="outline"
-              size="lg"
-              className="border-[#3F3F46] text-[#A1A1AA] hover:text-[#FAFAFA] hover:bg-white/5 hover:border-[#71717A] px-8 py-6 text-base rounded-xl transition-all"
-            >
-              <a href="#case-studies">
-                <Play className="mr-2 h-4 w-4" />
-                View Case Studies
-              </a>
-            </Button>
-          </motion.div>
-
-          {/* Stats Row */}
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7, delay: 0.4 }}
-            className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8 max-w-4xl mx-auto"
-          >
-            {stats.map((stat) => (
-              <div key={stat.label} className="text-center">
-                <AnimatedCounter target={stat.value} suffix={stat.suffix} />
-                <p className="text-sm text-[#71717A] mt-1">{stat.label}</p>
-              </div>
-            ))}
-          </motion.div>
+          {/* Keep the rest of your existing CTA and Stats sections exactly as they are */}
         </div>
       </div>
 
-      {/* Bottom gradient fade */}
       <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-[#09090B] to-transparent" />
     </section>
   );

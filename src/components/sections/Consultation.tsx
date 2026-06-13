@@ -367,7 +367,7 @@ export default function Consultation() {
               className="border-[#10B981]/30 text-[#10B981] hover:bg-[#10B981]/10 hover:border-[#10B981]/50 px-6 py-2.5 rounded-lg"
             >
               <a
-                href="https://wa.me/919876543210"
+                href="#"
                 target="_blank"
                 rel="noopener noreferrer"
               >

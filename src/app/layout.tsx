@@ -1,51 +1,24 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import { Toaster } from "@/components/ui/toaster";
+import { Toaster } from "@/components/ui/sonner";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
+  display: "swap",
 });
 
 const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
+  display: "swap",
 });
 
 export const metadata: Metadata = {
-  title: "UnderGrads Media | Marketing, Technology & Growth Consulting",
+  title: "UnderGrads Media - Redesign Concept",
   description:
-    "From branding and media production to software development and business consulting, we help businesses grow through strategic execution and measurable results.",
-  keywords: [
-    "UnderGrads Media",
-    "marketing agency",
-    "branding",
-    "software development",
-    "business consulting",
-    "growth consulting",
-    "digital marketing",
-    "UI/UX design",
-    "HR services",
-  ],
-  authors: [{ name: "UnderGrads Media" }],
-  icons: {
-    icon: "/logo.svg",
-  },
-  openGraph: {
-    title: "UnderGrads Media | Marketing, Technology & Growth Consulting",
-    description:
-      "Helping businesses scale through marketing, technology & growth consulting. End-to-end solutions for startups, SMEs, and growing enterprises.",
-    url: "https://undergradsmedia.com",
-    siteName: "UnderGrads Media",
-    type: "website",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "UnderGrads Media | Marketing, Technology & Growth Consulting",
-    description:
-      "Helping businesses scale through marketing, technology & growth consulting.",
-  },
+    "A redesign prototype created from UX/UI audit findings to improve user experience, trust, responsiveness and conversion optimization.",
 };
 
 export default function RootLayout({
